@@ -1,0 +1,13 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "hackerrank-orchestrate-mcp": {
+      "type": "remote",
+      "url": "https://www.hackerrank.com/community/orchestrate/mcp",
+      "enabled": true,
+      "oauth": {
+        "clientId": "https://opencode.ai/oauth/opencode/client.json"
+      }
+    }
+  }
+}
